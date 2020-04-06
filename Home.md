@@ -67,6 +67,62 @@ Adicionalmente para el caso de diagramas eléctricos se debe hacer la explicaci�
 
 ![](https://github.com/doalulema/Informe/blob/master/img/Diagrama1.jpg)
 
+![](https://github.com/doalulema/Informe/blob/master/img/Diagrama2.jpg)
+
+![](https://github.com/doalulema/Informe/blob/master/img/Diagrama4.jpg)
+
+
+6. LISTA DE COMPONENTES
+
+En este punto se indicará en una tabla todos los recursos que se han empleado para su desarrollo y todos los componentes electrónicos si fuera el caso.
+
+
+7. MAPA DE VARIABLES
+
+Este punto hace referencia a las variables que se emplean dentro de un programa, las cuales deben ser indicadas en la captura de una pantalla si son componentes visuales o especificados en una taba sin no son visibles en una interface. Se debe hacer referencia al tipo y la función que desempeñan en la aplicación.
+
+
+8. EXPLICACIÓN DEL CÓDIGO FUENTE
+
+En este punto se debe explicar cómo funcionan la implementación del programa, explicando los valores que requiere y los valores que devuelve.
+
+
+9.- DESCRIPCIÓN DE PRERREQUISITOS Y CONFIGURACIÓN
+
+En este punto se debe especificar las aplicaciones secundarias necesarias, la configuración del terminal, así como cualquier otra información necesaria para que pueda funcionar el proyecto, tanto en hardware como en software.
+
+
+10. APORTACIONES
+
+En este punto se indicará todo lo adicional fruto de lo investigado que se haya agregado al trabajo.
+
+
+11. CONCLUSIONES
+
+Se estable las conclusiones de cada asunto investigado, implicaciones para la teoría y resultados de las experiencias. Estos siempre estarán en relaciona los objetivos generales y específicos.
+
+
+12. RECOMENDACIONES
+
+Se establecen en función del proyecto y constituyen la base para un funcionamiento adecuado.
+
+
+13. CRONOGRAMA
+
+El estudiante detalla cada una de las tareas y actividades que va a ejecutar durante el desarrollo de su trabajo. Este cronograma debe representarse gráficamente mediante un   “DIAGRAMA DE GANTT”, el cual de ser desarrollado con MICROSOFT PROJECT.
+
+![](https://github.com/doalulema/Informe/blob/master/img/Diagrama5.jpg)
+
+14. BIBLIOGRAFÍA
+
+Emplear normas APA para el informe e IEEE para el artículo
+
+15. ANEXOS
+
+15.1 MANUAL DE USUARIO
+
+Constituye un documento en el cual se ilustra con imágenes y un lenguaje claro cómo utilizar la aplicación, evitando mencionar código. Además debe presentar como armar, instalar o conectar la aplicación, evitando los esquemas circuitales.
+
+15.2 HOJAS TÉCNICAS
+
  
-
-
