@@ -2,15 +2,15 @@
 
 Formular correctamente un problema consiste básicamente, en reducirlo a sus aspectos y relaciones esenciales. Debe ser formulado con precisión, en una o varias preguntas concretas donde se relacionen las variables implicadas, por ejemplo: ¿qué efecto?, ¿en qué condiciones...?, ¿cuál es la probabilidad de...?, ¿cómo se relaciona... con...?, etc. 
 Algunas condiciones que debe cumplir son: 
-•	Especificar lo que ha de determinarse o resolverse 
-•	Restringir el campo de estudio en un interrogante concreto 
-•	Enunciarse de una forma clara y unívoca, de modo que la respuesta sólo admita respuestas precisas 
-•	Susceptible de verificación empírica. No debe plantear juicios de valor sobre lo que es mejor o peor, sobre cómo debería ser idealmente la realidad, sino sobre cómo es realmente. 
+* Especificar lo que ha de determinarse o resolverse 
+* Restringir el campo de estudio en un interrogante concreto 
+* Enunciarse de una forma clara y unívoca, de modo que la respuesta sólo admita respuestas precisas 
+* Susceptible de verificación empírica. No debe plantear juicios de valor sobre lo que es mejor o peor, sobre cómo debería ser idealmente la realidad, sino sobre cómo es realmente. 
 
 Su formulación debe responder a tres criterios básicos: 
-•	Claridad. Cualquier persona que lea el problema debe entender a qué cuestiones se pretende responder con la investigación 
-•	Concisión. 
-•	Operatividad. El planteamiento operacional consiste en especificar no sólo el fenómeno, sino también en qué unidades va a ser medidos cada uno de estos efectos. 
+* Claridad. Cualquier persona que lea el problema debe entender a qué cuestiones se pretende responder con la investigación 
+* Concisión. 
+* Operatividad. El planteamiento operacional consiste en especificar no sólo el fenómeno, sino también en qué unidades va a ser medidos cada uno de estos efectos. 
 
 2. OBJETIVOS
 
@@ -20,7 +20,7 @@ El objetivo de la investigación es el enunciado claro y preciso de las metas qu
 Los objetivos generales dan origen a objetivos específicos que indica lo que se pretende realizar en cada una de las etapas de la investigación. La suma de los objetivos específicos es igual al objetivo general y por tanto a los resultados esperados de la investigación. Conviene notar que son los objetivos específicos los que se investigan y no el objetivo general, ya que este se logra de los resultados. 
 
 Los objetivos de investigación deben cumplir ciertas características: 
-•	Deben ser concretos, cuantificables, verificables 
+Deben ser concretos, cuantificables, verificables 
 •	Deben estar redactados utilizando verbos en infinitivo 
 •	Deben ser alcanzables por el investigador. 
 •	Tienen que estar ligados con el tiempo. 
