@@ -65,7 +65,7 @@ Los diagramas hacen referencia a una representación visual de lo que se ha desa
 
 Adicionalmente para el caso de diagramas eléctricos se debe hacer la explicación de los circuitos.
 
-
+![](https://github.com/doalulema/Informe/blob/master/img/Diagrama1.jpg)
 
  
 
